@@ -1,0 +1,6 @@
+{
+  "name": "C Lab Archive",
+  "description": "Access, search, copy, and download C Data Structures Lab Programs 7 through 12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
